@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos — David Santiago Cajica Penagos</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="nav-shell">
+    <header class="floating-navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        David Cajica
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html" class="active">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+      </nav>
+      <a href="sobre-mi.html#contacto" class="btn-nav">Contactar</a>
+    </header>
+  </div>
+
+  <main class="projects-workspace">
+    <div class="container">
+      <div class="workspace-header">
+        <div>
+          <span class="eyebrow">Portafolio Interactivo</span>
+          <h1>Proyectos Seleccionados</h1>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos (10)</button>
+          <button class="filter-btn" data-filter="ux-ui">UX - UI</button>
+          <button class="filter-btn" data-filter="juegos-3d">Videojuegos y 3D</button>
+          <button class="filter-btn" data-filter="diseno-ar">Diseño y AR</button>
+          <button class="filter-btn" data-filter="audiovisual">Animación, Audio y Mapping</button>
+        </div>
+      </div>
+
+      <section class="stage-viewer" aria-live="polite">
+        <div class="stage-media" id="stageMediaContainer">
+        </div>
+
+        <div class="stage-info">
+          <div>
+            <span id="stageTech" class="eyebrow"></span>
+            <h2 id="stageTitle"></h2>
+            <p id="stageDesc"></p>
+            <a id="stageLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary stage-ext-link" style="display: none;"></a>
+          </div>
+
+          <div class="stage-controls">
+            <button id="prevProject" class="btn-outline">← Anterior</button>
+            <span id="stageCounter" class="counter-pill">1 / 10</span>
+            <button id="nextProject" class="btn-outline">Siguiente →</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="selector-section">
+        <h3 class="selector-title">Selecciona un proyecto para cargarlo en el visor:</h3>
+        <div class="project-selector-list">
+
+          <button type="button"
+                  class="project-item active"
+                  data-category="ux-ui"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/WAPHYWQ6qTE"
+                  data-title="Agilizapp"
+                  data-tech="UX / UI - Prototipado en Figma"
+                  data-desc="Aplicación móvil diseñada en Figma para optimizar la consulta y planificación de rutas del sistema de transporte SITP y TransMilenio en Bogotá.">
+            <img src="assets/img/AZ.png" alt="Agilizapp" />
+            <div class="item-meta">
+              <span class="item-cat">UX - UI</span>
+              <strong>Agilizapp</strong>
+              <small>App en Figma sobre rutas SITP y TransMilenio</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="audiovisual"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/a5JizyBHqI0?si=RaNoE2QhMXiMx2NM"
+                  data-title="Ballenita"
+                  data-tech="Animación 2D - Narrativa Ilustrada"
+                  data-desc="Proyecto de animación 2D sobre la vida marina, dando movimiento, ritmo y expresividad a los personajes y escenarios.">
+            <img src="assets/img/Ballena.png" alt="Ballenita" />
+            <div class="item-meta">
+              <span class="item-cat">Animación, Audio y Mapping</span>
+              <strong>Ballenita</strong>
+              <small>Animación 2D de libro de la vida marina</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="juegos-3d"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/AsNJvm3ukAM?si=JZ6PXFZ5YVUFDDHn"
+                  data-title="Nohoch"
+                  data-tech="Desarrollo de Videojuegos - Exploración"
+                  data-desc="Videojuego de exploración ambientado en la cultura maya, enfocado en el recorrido de escenarios, ambientación y descubrimiento de elementos culturales.">
+            <img src="assets/img/Nohoch.png" alt="Nohoch" />
+            <div class="item-meta">
+              <span class="item-cat">Videojuegos y 3D</span>
+              <strong>Nohoch</strong>
+              <small>Videojuego de exploración de cultura maya</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="diseno-ar"
+                  data-type="image"
+                  data-src="assets/img/GOW.jpg"
+                  data-title="Diseño Mando — God of War"
+                  data-tech="Diseño de Producto - Arte Conceptual"
+                  data-desc="Diseño personalizado de control de PlayStation 5 inspirado en la estética y acabados del universo de God of War.">
+            <img src="assets/img/GOW.jpg" alt="Diseño Mando God of War" />
+            <div class="item-meta">
+              <span class="item-cat">Diseño y AR</span>
+              <strong>Diseño Mando</strong>
+              <small>Control de PlayStation temático de God of War</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="diseno-ar"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/mpBDz5GB3zI"
+                  data-title="Diseño Filtro — Fantasía e IA"
+                  data-tech="Realidad Aumentada - Generación con IA"
+                  data-desc="Creación de filtro interactivo con temática de fantasía que integra recursos visuales generados por inteligencia artificial.">
+            <img src="assets/img/Filtro.jpeg" alt="Diseño Filtro Fantasía e IA" />
+            <div class="item-meta">
+              <span class="item-cat">Diseño y AR</span>
+              <strong>Diseño Filtro</strong>
+              <small>Filtro de fantasía con generación de IA</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="audiovisual"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/VBbS76y_KU0?si=BKgh7h8DaOT3bUTv"
+                  data-title="Sonorización — Guerra de los Mundos"
+                  data-tech="Diseño Sonoro - Foley y Postproducción de Audio"
+                  data-desc="Reconstrucción sonora de una escena de la película La Guerra de los Mundos, trabajando efectos, foley y mezcla.">
+            <img src="assets/img/Sono.png" alt="Sonorización Guerra de los Mundos" />
+            <div class="item-meta">
+              <span class="item-cat">Animación, Audio y Mapping</span>
+              <strong>Sonorización de Escena</strong>
+              <small>Diseño sonoro para Guerra de los Mundos</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="juegos-3d"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/MlAx-YjDvVo?si=Gq7BXePYXMEnj4Si"
+                  data-title="Espacio Virtual Cultura Maya"
+                  data-tech="Unity - Entorno Virtual en Spatial"
+                  data-desc="Creación de un entorno virtual inspirado en la cultura maya desarrollado en Unity y publicado en la plataforma Spatial.">
+            <img src="assets/img/Maya.png" alt="Espacio virtual Spatial" />
+            <div class="item-meta">
+              <span class="item-cat">Videojuegos y 3D</span>
+              <strong>Espacio Virtual Spatial</strong>
+              <small>Entorno maya creado en Unity y publicado en Spatial</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="juegos-3d"
+                  data-type="image"
+                  data-src="assets/img/Modelos.png"
+                  data-title="Colección de Modelos 3D"
+                  data-tech="Modelado 3D - Personajes y Props"
+                  data-desc="Conjunto de modelos tridimensionales desarrollados para distintos proyectos multimedia, desde anatomía humana hasta objetos y props.">
+            <img src="assets/img/paisaje3D.png" alt="Modelos 3D" />
+            <div class="item-meta">
+              <span class="item-cat">Videojuegos y 3D</span>
+              <strong>Modelos 3D</strong>
+              <small>Modelados de personajes humanos y objetos</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="audiovisual"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/gelJUKqYLtQ?si=mdIDbrjiRh7cK357"
+                  data-title="Videomapping — Semana de la Innovación"
+                  data-tech="Videomapping - Semillero Universitario"
+                  data-desc="Proyecto de proyección audiovisual y videomapping desarrollado como integrante del semillero de investigación para la Semana de la Innovación de la universidad.">
+            <img src="assets/img/Mapping.png" alt="Videomapping Semana de la Innovación" />
+            <div class="item-meta">
+              <span class="item-cat">Animación, Audio y Mapping</span>
+              <strong>Videomapping</strong>
+              <small>Proyección para Semana de la Innovación (Semillero)</small>
+            </div>
+          </button>
+
+          <button type="button"
+                  class="project-item"
+                  data-category="ux-ui"
+                  data-type="youtube"
+                  data-src="https://www.youtube.com/embed/HFSfiCEzfbw"
+                  data-title="WuWei App"
+                  data-tech="UX / UI - Companion App en Figma"
+                  data-desc="Aplicación diseñada en Figma alrededor del universo y estética del videojuego Wu Wei.">
+            <img src="assets/img/Wuwei.png" alt="WuWei App" />
+            <div class="item-meta">
+              <span class="item-cat">UX - UI</span>
+              <strong>WuWei App</strong>
+              <small>App en Figma sobre el videojuego Wu Wei</small>
+            </div>
+          </button>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 David Santiago Cajica Penagos — Bogotá D. C., Colombia</p>
+      <div class="footer-links">
+        <a href="mailto:santiagopenagos208@gmail.com">santiagopenagos208@gmail.com</a>
+        <a href="tel:+573003896910">300 389 6910</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
